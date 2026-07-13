@@ -1,0 +1,6 @@
+{
+  "name": "SoloMarketer",
+  "description": "Premium AI-powered marketing automation suite for solo founders. Generate automated email sequences, schedule social media posts, build landing pages with conversion tracking, and scale your business easily.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
